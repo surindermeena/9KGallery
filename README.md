@@ -58,3 +58,6 @@ Open the URL shown in the terminal, usually:
 ```text
 http://127.0.0.1:8000
 ```
+
+![Project Screenshot](https://github.com/surindermeena/9KGallery/blob/main/Screenshot_1.png)
+![Project Screenshot](https://github.com/surindermeena/9KGallery/blob/main/Screenshot_2.png)
